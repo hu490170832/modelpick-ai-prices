@@ -29,7 +29,8 @@ For the newest copy (updated within 6 hours), use `https://modelpick.dev/data/pr
 | `releaseDate`, `contextLength`, `maxOutputTokens`, `status` | specs |
 | `source.kind` | `models.dev`, or `verified` when modelpick checked prices against the official pricing page |
 | `source.verifiedParts` | price blocks modelpick checked against the provider's pricing page |
-| `source.checkedAt` | when the price was checked |
+| `source.checkedAt` | when modelpick last fetched the price (absent for prices modelpick enters itself) |
+| `source.verifiedAt`, `source.officialPricingUrl` | when and where modelpick verified the price (`verified` only) |
 | `contentUpdatedAt` | last day this model's prices or specs changed |
 | `url` | the model's page on modelpick, with its price history |
 
