@@ -27,7 +27,7 @@ For the newest copy (updated within 6 hours), use `https://modelpick.dev/data/pr
 | `batch`, `offPeak` | batch and off-peak prices where the provider publishes them |
 | `extraPrices` | reasoning output and audio token prices where billed separately |
 | `releaseDate`, `contextLength`, `maxOutputTokens`, `status` | specs |
-| `source.kind` | `models.dev` or `official` |
+| `source.kind` | `models.dev`, or `verified` when modelpick checked prices against the official pricing page |
 | `source.verifiedParts` | price blocks modelpick checked against the provider's pricing page |
 | `source.checkedAt` | when the price was checked |
 | `contentUpdatedAt` | last day this model's prices or specs changed |
