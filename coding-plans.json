@@ -27,6 +27,35 @@
       "planBrand": "Copilot",
       "url": "https://github.com/features/copilot/plans",
       "page": "https://modelpick.dev/coding-plans/copilot/"
+    },
+    "grok-build": {
+      "name": "Grok Build",
+      "vendor": "xAI",
+      "planBrand": "Grok",
+      "url": "https://grok.com/pricing",
+      "formerly": "Cursor",
+      "page": "https://modelpick.dev/coding-plans/grok-build/"
+    },
+    "glm": {
+      "name": "GLM Coding Plan",
+      "vendor": "Z.ai",
+      "planBrand": "GLM Coding",
+      "url": "https://z.ai/subscribe",
+      "page": "https://modelpick.dev/coding-plans/glm/"
+    },
+    "kimi-code": {
+      "name": "Kimi Code",
+      "vendor": "Moonshot AI",
+      "planBrand": "Kimi",
+      "url": "https://www.kimi.ai/help/membership/membership-pricing",
+      "page": "https://modelpick.dev/coding-plans/kimi-code/"
+    },
+    "minimax-code": {
+      "name": "MiniMax Code",
+      "vendor": "MiniMax",
+      "planBrand": "MiniMax M Plan",
+      "url": "https://www.minimax.io/m-plan",
+      "page": "https://modelpick.dev/coding-plans/minimax-code/"
     }
   },
   "plans": [
@@ -187,6 +216,182 @@
       },
       "url": "https://github.com/features/copilot/plans",
       "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "grok-free",
+      "product": "grok-build",
+      "name": "Free",
+      "audience": "individual",
+      "monthly": 0,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://grok.com/pricing",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "grok-plus",
+      "product": "grok-build",
+      "name": "Plus",
+      "audience": "individual",
+      "monthly": 8,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://grok.com/pricing",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "grok-premium",
+      "product": "grok-build",
+      "name": "Premium",
+      "audience": "individual",
+      "monthly": 30,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://grok.com/pricing",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "grok-super",
+      "product": "grok-build",
+      "name": "Super",
+      "audience": "individual",
+      "monthly": 100,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://grok.com/pricing",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "grok-ultra",
+      "product": "grok-build",
+      "name": "Ultra",
+      "audience": "individual",
+      "monthly": 200,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://grok.com/pricing",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "glm-lite",
+      "product": "glm",
+      "name": "Lite",
+      "audience": "individual",
+      "monthly": 18,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://z.ai/subscribe",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "glm-pro",
+      "product": "glm",
+      "name": "Pro",
+      "audience": "individual",
+      "monthly": 80,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://z.ai/subscribe",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "glm-max",
+      "product": "glm",
+      "name": "Max",
+      "audience": "individual",
+      "monthly": 168,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://z.ai/subscribe",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "kimi-plus",
+      "product": "kimi-code",
+      "name": "Plus",
+      "audience": "individual",
+      "monthly": 19,
+      "annualMonthly": 15,
+      "includedCredit": null,
+      "url": "https://www.kimi.ai/help/membership/membership-pricing",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "kimi-pro",
+      "product": "kimi-code",
+      "name": "Pro",
+      "audience": "individual",
+      "monthly": 39,
+      "annualMonthly": 31,
+      "includedCredit": null,
+      "url": "https://www.kimi.ai/help/membership/membership-pricing",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "kimi-max",
+      "product": "kimi-code",
+      "name": "Max",
+      "audience": "individual",
+      "monthly": 99,
+      "annualMonthly": 79,
+      "includedCredit": null,
+      "url": "https://www.kimi.ai/help/membership/membership-pricing",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "kimi-ultra",
+      "product": "kimi-code",
+      "name": "Ultra",
+      "audience": "individual",
+      "monthly": 199,
+      "annualMonthly": 159,
+      "includedCredit": null,
+      "url": "https://www.kimi.ai/help/membership/membership-pricing",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "minimax-go",
+      "product": "minimax-code",
+      "name": "Go",
+      "audience": "individual",
+      "monthly": 22,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://www.minimax.io/m-plan",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "minimax-explore",
+      "product": "minimax-code",
+      "name": "Explore",
+      "audience": "individual",
+      "monthly": 55,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://www.minimax.io/m-plan",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "minimax-build",
+      "product": "minimax-code",
+      "name": "Build",
+      "audience": "individual",
+      "monthly": 132,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://www.minimax.io/m-plan",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "minimax-scale",
+      "product": "minimax-code",
+      "name": "Scale",
+      "audience": "individual",
+      "monthly": 200,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://www.minimax.io/m-plan",
+      "verifiedAt": "2026-12-19"
     }
   ]
 }
