@@ -1,0 +1,37 @@
+name: Update prices
+
+on:
+  # modelpick.dev checks prices every 6 hours; pull 40 minutes after each check
+  schedule:
+    - cron: "40 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Pull the JSON files from modelpick.dev
+        id: pull
+        run: scripts/update.sh
+
+      - name: Commit when content changed
+        if: steps.pull.outputs.changed != ''
+        env:
+          CHANGED: ${{ steps.pull.outputs.changed }}
+          CONTENT_DATE: ${{ steps.pull.outputs.content_date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prices.json coding-plans.json media-prices.json
+          git commit -m "data: ${CONTENT_DATE:-update} (${CHANGED})"
+          git push

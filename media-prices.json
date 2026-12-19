@@ -1,0 +1,1095 @@
+{
+  "name": "modelpick AI video, image and voice API prices",
+  "description": "US dollars per second of video (unit second), per image (unit image), per 1M characters of text to speech (unit 1m-characters) or per hour of transcribed audio (unit hour), by tier; audio true/false where the official page prices video with and without native audio. tokenBilled means the official page bills by tokens and also lists these per-second prices. listed is the price as written on the official page when it uses a different unit: per 1K characters, per minute, or runway-credits (Runway credits per second, at $0.01 per credit). input 'image' means image to video only (a start image is required). inputVideoBilled means input video seconds are billed too; examples on the site count output only. mode (speech to text only) is batch for pre-recorded audio or realtime for streaming. legacy true marks a tier the official page lists under legacy models.",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Credit modelpick and link to the modelpick page for the item (the url or page field)."
+  },
+  "models": [
+    {
+      "id": "seedance-2-5",
+      "name": "Seedance 2.5",
+      "vendor": "ByteDance",
+      "platform": "BytePlus ModelArk",
+      "kind": "video",
+      "unit": "second",
+      "apiModelId": "dreamina-seedance-2-5-260628",
+      "variants": [
+        {
+          "size": "480p",
+          "price": 0.103
+        },
+        {
+          "size": "720p",
+          "price": 0.231
+        },
+        {
+          "size": "1080p",
+          "price": 0.569
+        },
+        {
+          "size": "4K",
+          "price": 0.914
+        }
+      ],
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "tokenBilled": true,
+      "page": "https://modelpick.dev/media-pricing/seedance-2-5/"
+    },
+    {
+      "id": "seedance-2-0",
+      "name": "Seedance 2.0",
+      "vendor": "ByteDance",
+      "platform": "BytePlus ModelArk",
+      "kind": "video",
+      "unit": "second",
+      "apiModelId": "dreamina-seedance-2-0-260128",
+      "variants": [
+        {
+          "size": "480p",
+          "price": 0.07
+        },
+        {
+          "size": "720p",
+          "price": 0.15
+        },
+        {
+          "size": "1080p",
+          "price": 0.37
+        },
+        {
+          "size": "4K",
+          "price": 0.78
+        }
+      ],
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "tokenBilled": true,
+      "page": "https://modelpick.dev/media-pricing/seedance-2-0/"
+    },
+    {
+      "id": "seedance-2-0-fast",
+      "name": "Seedance 2.0 Fast",
+      "vendor": "ByteDance",
+      "platform": "BytePlus ModelArk",
+      "kind": "video",
+      "unit": "second",
+      "apiModelId": "dreamina-seedance-2-0-fast-260128",
+      "variants": [
+        {
+          "size": "480p",
+          "price": 0.06
+        },
+        {
+          "size": "720p",
+          "price": 0.12
+        }
+      ],
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "tokenBilled": true,
+      "page": "https://modelpick.dev/media-pricing/seedance-2-0-fast/"
+    },
+    {
+      "id": "seedance-2-0-mini",
+      "name": "Seedance 2.0 Mini",
+      "vendor": "ByteDance",
+      "platform": "BytePlus ModelArk",
+      "kind": "video",
+      "unit": "second",
+      "apiModelId": "dreamina-seedance-2-0-mini-260615",
+      "variants": [
+        {
+          "size": "480p",
+          "price": 0.04
+        },
+        {
+          "size": "720p",
+          "price": 0.08
+        }
+      ],
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "tokenBilled": true,
+      "page": "https://modelpick.dev/media-pricing/seedance-2-0-mini/"
+    },
+    {
+      "id": "kling-3-0",
+      "name": "Kling 3.0",
+      "vendor": "Kuaishou",
+      "platform": "Kling AI Open Platform",
+      "kind": "video",
+      "unit": "second",
+      "apiModelId": null,
+      "variants": [
+        {
+          "size": "720p",
+          "audio": false,
+          "price": 0.084
+        },
+        {
+          "size": "1080p",
+          "audio": false,
+          "price": 0.112
+        },
+        {
+          "size": "4K",
+          "audio": false,
+          "price": 0.42
+        },
+        {
+          "size": "720p",
+          "audio": true,
+          "price": 0.126
+        },
+        {
+          "size": "1080p",
+          "audio": true,
+          "price": 0.168
+        },
+        {
+          "size": "4K",
+          "audio": true,
+          "price": 0.42
+        }
+      ],
+      "url": "https://kling.ai/document-api/pricing/base/video",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/kling-3-0/"
+    },
+    {
+      "id": "kling-3-0-turbo",
+      "name": "Kling 3.0 Turbo",
+      "vendor": "Kuaishou",
+      "platform": "Kling AI Open Platform",
+      "kind": "video",
+      "unit": "second",
+      "apiModelId": null,
+      "variants": [
+        {
+          "size": "720p",
+          "audio": true,
+          "price": 0.112
+        },
+        {
+          "size": "1080p",
+          "audio": true,
+          "price": 0.14
+        }
+      ],
+      "url": "https://kling.ai/document-api/pricing/base/video",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/kling-3-0-turbo/"
+    },
+    {
+      "id": "kling-2-6",
+      "name": "Kling 2.6",
+      "vendor": "Kuaishou",
+      "platform": "Kling AI Open Platform",
+      "kind": "video",
+      "unit": "second",
+      "apiModelId": null,
+      "variants": [
+        {
+          "size": "720p",
+          "audio": false,
+          "price": 0.042
+        },
+        {
+          "size": "1080p",
+          "audio": false,
+          "price": 0.07
+        },
+        {
+          "size": "1080p",
+          "audio": true,
+          "price": 0.14
+        }
+      ],
+      "url": "https://kling.ai/document-api/pricing/base/video",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/kling-2-6/"
+    },
+    {
+      "id": "nano-banana-pro",
+      "name": "Nano Banana Pro (Gemini 3 Pro Image)",
+      "vendor": "Google",
+      "platform": "Gemini API",
+      "kind": "image",
+      "unit": "image",
+      "apiModelId": "gemini-3-pro-image",
+      "variants": [
+        {
+          "size": "1K / 2K",
+          "price": 0.134
+        },
+        {
+          "size": "4K",
+          "price": 0.24
+        }
+      ],
+      "url": "https://aistudio.google.com/docs/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/nano-banana-pro/"
+    },
+    {
+      "id": "nano-banana-2",
+      "name": "Nano Banana 2 (Gemini 3.1 Flash Image)",
+      "vendor": "Google",
+      "platform": "Gemini API",
+      "kind": "image",
+      "unit": "image",
+      "apiModelId": "gemini-3.1-flash-image",
+      "variants": [
+        {
+          "size": "0.5K",
+          "price": 0.045
+        },
+        {
+          "size": "1K",
+          "price": 0.067
+        },
+        {
+          "size": "2K",
+          "price": 0.101
+        },
+        {
+          "size": "4K",
+          "price": 0.151
+        }
+      ],
+      "url": "https://aistudio.google.com/docs/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/nano-banana-2/"
+    },
+    {
+      "id": "nano-banana-2-1",
+      "name": "Nano Banana 2.1",
+      "vendor": "Google",
+      "platform": "Gemini API",
+      "kind": "image",
+      "unit": "image",
+      "apiModelId": "gemini-nano-banana-2.1",
+      "variants": [
+        {
+          "size": "1K",
+          "price": 0.0336
+        },
+        {
+          "size": "2K",
+          "price": 0.0504
+        },
+        {
+          "size": "4K",
+          "price": 0.113
+        }
+      ],
+      "url": "https://aistudio.google.com/docs/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/nano-banana-2-1/"
+    },
+    {
+      "id": "nano-banana-2-lite",
+      "name": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+      "vendor": "Google",
+      "platform": "Gemini API",
+      "kind": "image",
+      "unit": "image",
+      "apiModelId": "gemini-3.1-flash-lite-image",
+      "variants": [
+        {
+          "size": "1K",
+          "price": 0.0336
+        }
+      ],
+      "url": "https://aistudio.google.com/docs/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/nano-banana-2-lite/"
+    },
+    {
+      "id": "seedream-5-0-pro",
+      "name": "Seedream 5.0 Pro",
+      "vendor": "ByteDance",
+      "platform": "BytePlus ModelArk",
+      "kind": "image",
+      "unit": "image",
+      "apiModelId": "dola-seedream-5-0-pro-260628",
+      "variants": [
+        {
+          "size": "≤1.5K",
+          "price": 0.045
+        },
+        {
+          "size": ">1.5K",
+          "price": 0.09
+        }
+      ],
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/seedream-5-0-pro/"
+    },
+    {
+      "id": "seedream-5-0-flash",
+      "name": "Seedream 5.0 Flash",
+      "vendor": "ByteDance",
+      "platform": "BytePlus ModelArk",
+      "kind": "image",
+      "unit": "image",
+      "apiModelId": "dola-seedream-5-0-flash-260915",
+      "variants": [
+        {
+          "price": 0.018
+        }
+      ],
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/seedream-5-0-flash/"
+    },
+    {
+      "id": "seedream-4-5",
+      "name": "Seedream 4.5",
+      "vendor": "ByteDance",
+      "platform": "BytePlus ModelArk",
+      "kind": "image",
+      "unit": "image",
+      "apiModelId": "seedream-4-5-251128",
+      "variants": [
+        {
+          "price": 0.04
+        }
+      ],
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/seedream-4-5/"
+    },
+    {
+      "id": "elevenlabs-v4",
+      "name": "Eleven v4",
+      "vendor": "ElevenLabs",
+      "platform": "ElevenLabs API",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 80,
+          "listed": {
+            "price": 0.08,
+            "per": "1k-characters"
+          }
+        }
+      ],
+      "url": "https://elevenlabs.io/pricing/api",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/elevenlabs-v4/"
+    },
+    {
+      "id": "elevenlabs-v4-turbo",
+      "name": "Eleven v4 Turbo",
+      "vendor": "ElevenLabs",
+      "platform": "ElevenLabs API",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 40,
+          "listed": {
+            "price": 0.04,
+            "per": "1k-characters"
+          }
+        }
+      ],
+      "url": "https://elevenlabs.io/pricing/api",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/elevenlabs-v4-turbo/"
+    },
+    {
+      "id": "elevenlabs-v3",
+      "name": "Eleven v3",
+      "vendor": "ElevenLabs",
+      "platform": "ElevenLabs API",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 80,
+          "listed": {
+            "price": 0.08,
+            "per": "1k-characters"
+          }
+        }
+      ],
+      "url": "https://elevenlabs.io/pricing/api",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/elevenlabs-v3/"
+    },
+    {
+      "id": "elevenlabs-v3-conversational",
+      "name": "Eleven v3 Conversational",
+      "vendor": "ElevenLabs",
+      "platform": "ElevenLabs API",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 40,
+          "listed": {
+            "price": 0.04,
+            "per": "1k-characters"
+          }
+        }
+      ],
+      "url": "https://elevenlabs.io/pricing/api",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/elevenlabs-v3-conversational/"
+    },
+    {
+      "id": "elevenlabs-multilingual-v2",
+      "name": "Eleven Multilingual v2",
+      "vendor": "ElevenLabs",
+      "platform": "ElevenLabs API",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 80,
+          "listed": {
+            "price": 0.08,
+            "per": "1k-characters"
+          }
+        }
+      ],
+      "url": "https://elevenlabs.io/pricing/api",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/elevenlabs-multilingual-v2/"
+    },
+    {
+      "id": "elevenlabs-flash-turbo",
+      "name": "Eleven Flash / Turbo",
+      "vendor": "ElevenLabs",
+      "platform": "ElevenLabs API",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 40,
+          "listed": {
+            "price": 0.04,
+            "per": "1k-characters"
+          }
+        }
+      ],
+      "url": "https://elevenlabs.io/pricing/api",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/elevenlabs-flash-turbo/"
+    },
+    {
+      "id": "openai-tts-1",
+      "name": "TTS-1",
+      "vendor": "OpenAI",
+      "platform": "OpenAI API",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": "tts-1",
+      "variants": [
+        {
+          "price": 15
+        }
+      ],
+      "url": "https://developers.openai.com/api/docs/models/tts-1",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/openai-tts-1/"
+    },
+    {
+      "id": "openai-tts-1-hd",
+      "name": "TTS-1 HD",
+      "vendor": "OpenAI",
+      "platform": "OpenAI API",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": "tts-1-hd",
+      "variants": [
+        {
+          "price": 30
+        }
+      ],
+      "url": "https://developers.openai.com/api/docs/models/tts-1-hd",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/openai-tts-1-hd/"
+    },
+    {
+      "id": "google-cloud-tts",
+      "name": "Google Cloud Text-to-Speech",
+      "vendor": "Google",
+      "platform": "Google Cloud",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": null,
+      "variants": [
+        {
+          "size": "Standard",
+          "price": 4,
+          "legacy": true
+        },
+        {
+          "size": "WaveNet",
+          "price": 4,
+          "legacy": true
+        },
+        {
+          "size": "Neural2",
+          "price": 16,
+          "legacy": true
+        },
+        {
+          "size": "Chirp 3: HD",
+          "price": 30
+        },
+        {
+          "size": "Studio",
+          "price": 160,
+          "legacy": true
+        }
+      ],
+      "url": "https://cloud.google.com/text-to-speech/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/google-cloud-tts/"
+    },
+    {
+      "id": "deepgram-aura-1",
+      "name": "Aura-1",
+      "vendor": "Deepgram",
+      "platform": "Deepgram API (pay as you go)",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 15,
+          "listed": {
+            "price": 0.015,
+            "per": "1k-characters"
+          }
+        }
+      ],
+      "url": "https://deepgram.com/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/deepgram-aura-1/"
+    },
+    {
+      "id": "deepgram-aura-2",
+      "name": "Aura-2",
+      "vendor": "Deepgram",
+      "platform": "Deepgram API (pay as you go)",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 30,
+          "listed": {
+            "price": 0.03,
+            "per": "1k-characters"
+          }
+        }
+      ],
+      "url": "https://deepgram.com/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/deepgram-aura-2/"
+    },
+    {
+      "id": "deepgram-flux-tts",
+      "name": "Flux TTS",
+      "vendor": "Deepgram",
+      "platform": "Deepgram API (pay as you go)",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 45,
+          "listed": {
+            "price": 0.045,
+            "per": "1k-characters"
+          }
+        }
+      ],
+      "url": "https://deepgram.com/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/deepgram-flux-tts/"
+    },
+    {
+      "id": "openai-gpt-transcribe",
+      "name": "GPT-Transcribe",
+      "vendor": "OpenAI",
+      "platform": "OpenAI API",
+      "kind": "stt",
+      "mode": "batch",
+      "unit": "hour",
+      "apiModelId": "gpt-transcribe",
+      "variants": [
+        {
+          "price": 0.27,
+          "listed": {
+            "price": 0.0045,
+            "per": "minute"
+          }
+        }
+      ],
+      "url": "https://developers.openai.com/api/docs/models/gpt-transcribe",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/openai-gpt-transcribe/"
+    },
+    {
+      "id": "openai-gpt-live-transcribe",
+      "name": "GPT-Live-Transcribe",
+      "vendor": "OpenAI",
+      "platform": "OpenAI API",
+      "kind": "stt",
+      "mode": "realtime",
+      "unit": "hour",
+      "apiModelId": "gpt-live-transcribe",
+      "variants": [
+        {
+          "price": 1.02,
+          "listed": {
+            "price": 0.017,
+            "per": "minute"
+          }
+        }
+      ],
+      "url": "https://developers.openai.com/api/docs/models/gpt-live-transcribe",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/openai-gpt-live-transcribe/"
+    },
+    {
+      "id": "openai-whisper",
+      "name": "Whisper",
+      "vendor": "OpenAI",
+      "platform": "OpenAI API",
+      "kind": "stt",
+      "mode": "batch",
+      "unit": "hour",
+      "apiModelId": "whisper-1",
+      "variants": [
+        {
+          "price": 0.36,
+          "listed": {
+            "price": 0.006,
+            "per": "minute"
+          }
+        }
+      ],
+      "url": "https://developers.openai.com/api/docs/models/whisper-1",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/openai-whisper/"
+    },
+    {
+      "id": "elevenlabs-scribe-v2",
+      "name": "Scribe v2",
+      "vendor": "ElevenLabs",
+      "platform": "ElevenLabs API",
+      "kind": "stt",
+      "mode": "batch",
+      "unit": "hour",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 0.2
+        }
+      ],
+      "url": "https://elevenlabs.io/pricing/api",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/elevenlabs-scribe-v2/"
+    },
+    {
+      "id": "elevenlabs-scribe-v2-realtime",
+      "name": "Scribe v2 Realtime",
+      "vendor": "ElevenLabs",
+      "platform": "ElevenLabs API",
+      "kind": "stt",
+      "mode": "realtime",
+      "unit": "hour",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 0.22
+        }
+      ],
+      "url": "https://elevenlabs.io/pricing/api",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/elevenlabs-scribe-v2-realtime/"
+    },
+    {
+      "id": "deepgram-nova-3",
+      "name": "Nova-3",
+      "vendor": "Deepgram",
+      "platform": "Deepgram API (pay as you go)",
+      "kind": "stt",
+      "mode": "batch",
+      "unit": "hour",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 0.258,
+          "listed": {
+            "price": 0.0043,
+            "per": "minute"
+          }
+        }
+      ],
+      "url": "https://deepgram.com/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/deepgram-nova-3/"
+    },
+    {
+      "id": "deepgram-nova-3-multilingual",
+      "name": "Nova-3 Multilingual",
+      "vendor": "Deepgram",
+      "platform": "Deepgram API (pay as you go)",
+      "kind": "stt",
+      "mode": "batch",
+      "unit": "hour",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 0.312,
+          "listed": {
+            "price": 0.0052,
+            "per": "minute"
+          }
+        }
+      ],
+      "url": "https://deepgram.com/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/deepgram-nova-3-multilingual/"
+    },
+    {
+      "id": "assemblyai-universal-3-5-pro",
+      "name": "Universal-3.5 Pro",
+      "vendor": "AssemblyAI",
+      "platform": "AssemblyAI API",
+      "kind": "stt",
+      "mode": "batch",
+      "unit": "hour",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 0.21
+        }
+      ],
+      "url": "https://www.assemblyai.com/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/assemblyai-universal-3-5-pro/"
+    },
+    {
+      "id": "assemblyai-universal-2",
+      "name": "Universal-2",
+      "vendor": "AssemblyAI",
+      "platform": "AssemblyAI API",
+      "kind": "stt",
+      "mode": "batch",
+      "unit": "hour",
+      "apiModelId": null,
+      "variants": [
+        {
+          "price": 0.15
+        }
+      ],
+      "url": "https://www.assemblyai.com/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/assemblyai-universal-2/"
+    },
+    {
+      "id": "minimax-h3",
+      "name": "MiniMax H3",
+      "vendor": "MiniMax",
+      "platform": "MiniMax API (pay as you go)",
+      "kind": "video",
+      "inputVideoBilled": true,
+      "unit": "second",
+      "apiModelId": "MiniMax-H3",
+      "variants": [
+        {
+          "size": "768P",
+          "price": 0.08
+        },
+        {
+          "size": "2K",
+          "price": 0.13
+        }
+      ],
+      "url": "https://platform.minimax.io/docs/guides/pricing-paygo",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/minimax-h3/"
+    },
+    {
+      "id": "minimax-h3-max",
+      "name": "MiniMax H3-Max",
+      "vendor": "MiniMax",
+      "platform": "MiniMax API (pay as you go)",
+      "kind": "video",
+      "inputVideoBilled": true,
+      "unit": "second",
+      "apiModelId": "MiniMax-H3-Max",
+      "variants": [
+        {
+          "size": "480P",
+          "price": 0.05
+        },
+        {
+          "size": "768P",
+          "price": 0.08
+        }
+      ],
+      "url": "https://platform.minimax.io/docs/guides/pricing-paygo",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/minimax-h3-max/"
+    },
+    {
+      "id": "wan-3-0",
+      "name": "Wan 3.0",
+      "vendor": "Alibaba",
+      "platform": "Alibaba Cloud Model Studio (International)",
+      "kind": "video",
+      "inputVideoBilled": true,
+      "unit": "second",
+      "apiModelId": "wan3.0-video",
+      "variants": [
+        {
+          "size": "480P",
+          "price": 0.05
+        },
+        {
+          "size": "720P",
+          "price": 0.1
+        },
+        {
+          "size": "1080P",
+          "price": 0.2
+        }
+      ],
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/wan-3-0/"
+    },
+    {
+      "id": "wan-3-0-prime",
+      "name": "Wan 3.0 Prime",
+      "vendor": "Alibaba",
+      "platform": "Alibaba Cloud Model Studio (International)",
+      "kind": "video",
+      "inputVideoBilled": true,
+      "unit": "second",
+      "apiModelId": "wan3.0-video-prime",
+      "variants": [
+        {
+          "size": "480P",
+          "price": 0.068
+        },
+        {
+          "size": "720P",
+          "price": 0.14
+        },
+        {
+          "size": "1080P",
+          "price": 0.28
+        }
+      ],
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/wan-3-0-prime/"
+    },
+    {
+      "id": "wan-2-7",
+      "name": "Wan 2.7",
+      "vendor": "Alibaba",
+      "platform": "Alibaba Cloud Model Studio (International)",
+      "kind": "video",
+      "unit": "second",
+      "apiModelId": "wan2.7-t2v",
+      "variants": [
+        {
+          "size": "720P",
+          "price": 0.1
+        },
+        {
+          "size": "1080P",
+          "price": 0.15
+        }
+      ],
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/wan-2-7/"
+    },
+    {
+      "id": "runway-gen-4-5",
+      "name": "Runway Gen-4.5",
+      "vendor": "Runway",
+      "platform": "Runway API",
+      "kind": "video",
+      "unit": "second",
+      "apiModelId": "gen4.5",
+      "variants": [
+        {
+          "price": 0.12,
+          "listed": {
+            "price": 12,
+            "per": "runway-credits"
+          }
+        }
+      ],
+      "url": "https://docs.dev.runwayml.com/guides/pricing/",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/runway-gen-4-5/"
+    },
+    {
+      "id": "runway-gen-4-turbo",
+      "name": "Runway Gen-4 Turbo",
+      "vendor": "Runway",
+      "platform": "Runway API",
+      "kind": "video",
+      "input": "image",
+      "unit": "second",
+      "apiModelId": "gen4_turbo",
+      "variants": [
+        {
+          "price": 0.05,
+          "listed": {
+            "price": 5,
+            "per": "runway-credits"
+          }
+        }
+      ],
+      "url": "https://docs.dev.runwayml.com/guides/pricing/",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/runway-gen-4-turbo/"
+    },
+    {
+      "id": "minimax-image-01",
+      "name": "MiniMax image-01",
+      "vendor": "MiniMax",
+      "platform": "MiniMax API (pay as you go)",
+      "kind": "image",
+      "unit": "image",
+      "apiModelId": "image-01",
+      "variants": [
+        {
+          "price": 0.0035
+        }
+      ],
+      "url": "https://platform.minimax.io/docs/guides/pricing-paygo",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/minimax-image-01/"
+    },
+    {
+      "id": "wan-2-7-image-pro",
+      "name": "Wan 2.7 Image Pro",
+      "vendor": "Alibaba",
+      "platform": "Alibaba Cloud Model Studio (International)",
+      "kind": "image",
+      "unit": "image",
+      "apiModelId": "wan2.7-image-pro",
+      "variants": [
+        {
+          "price": 0.075
+        }
+      ],
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/wan-2-7-image-pro/"
+    },
+    {
+      "id": "wan-2-7-image",
+      "name": "Wan 2.7 Image",
+      "vendor": "Alibaba",
+      "platform": "Alibaba Cloud Model Studio (International)",
+      "kind": "image",
+      "unit": "image",
+      "apiModelId": "wan2.7-image",
+      "variants": [
+        {
+          "price": 0.03
+        }
+      ],
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/wan-2-7-image/"
+    },
+    {
+      "id": "flux-3-image",
+      "name": "FLUX 3 Image",
+      "vendor": "Black Forest Labs",
+      "platform": "BFL API",
+      "kind": "image",
+      "unit": "image",
+      "apiModelId": null,
+      "variants": [
+        {
+          "size": "768 × 768",
+          "price": 0.041
+        },
+        {
+          "size": "1K",
+          "price": 0.048
+        },
+        {
+          "size": "1.5K",
+          "price": 0.07
+        },
+        {
+          "size": "2K",
+          "price": 0.1
+        },
+        {
+          "size": "4K",
+          "price": 0.607
+        }
+      ],
+      "url": "https://bfl.ai/pricing",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/flux-3-image/"
+    },
+    {
+      "id": "minimax-speech-2-8-hd",
+      "name": "MiniMax Speech 2.8 HD",
+      "vendor": "MiniMax",
+      "platform": "MiniMax API (pay as you go)",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": "speech-2.8-hd",
+      "variants": [
+        {
+          "price": 100
+        }
+      ],
+      "url": "https://platform.minimax.io/docs/guides/pricing-paygo",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/minimax-speech-2-8-hd/"
+    },
+    {
+      "id": "minimax-speech-2-8-turbo",
+      "name": "MiniMax Speech 2.8 Turbo",
+      "vendor": "MiniMax",
+      "platform": "MiniMax API (pay as you go)",
+      "kind": "tts",
+      "unit": "1m-characters",
+      "apiModelId": "speech-2.8-turbo",
+      "variants": [
+        {
+          "price": 60
+        }
+      ],
+      "url": "https://platform.minimax.io/docs/guides/pricing-paygo",
+      "verifiedAt": "2026-12-13",
+      "page": "https://modelpick.dev/media-pricing/minimax-speech-2-8-turbo/"
+    }
+  ]
+}

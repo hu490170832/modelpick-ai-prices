@@ -1,0 +1,192 @@
+{
+  "name": "modelpick AI coding plans",
+  "description": "Subscription plans for AI coding tools, in US dollars per month. monthly is the price billed monthly; annualMonthly is the per-month price when billed yearly (null if not published). includedCredit is a stated monthly credit: scope api = usable on the vendor's API only, product = usable inside the product. Usage limits are not published as token counts.",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Credit modelpick and link to the modelpick page for the item (the url or page field)."
+  },
+  "products": {
+    "claude-code": {
+      "name": "Claude Code",
+      "vendor": "Anthropic",
+      "planBrand": "Claude",
+      "url": "https://claude.com/pricing",
+      "page": "https://modelpick.dev/coding-plans/claude-code/"
+    },
+    "codex": {
+      "name": "Codex",
+      "vendor": "OpenAI",
+      "planBrand": "ChatGPT",
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "page": "https://modelpick.dev/coding-plans/codex/"
+    },
+    "copilot": {
+      "name": "GitHub Copilot",
+      "vendor": "GitHub",
+      "planBrand": "Copilot",
+      "url": "https://github.com/features/copilot/plans",
+      "page": "https://modelpick.dev/coding-plans/copilot/"
+    }
+  },
+  "plans": [
+    {
+      "id": "claude-pro",
+      "product": "claude-code",
+      "name": "Pro",
+      "audience": "individual",
+      "monthly": 20,
+      "annualMonthly": 17,
+      "includedCredit": null,
+      "url": "https://claude.com/pricing",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "claude-max-5x",
+      "product": "claude-code",
+      "name": "Max",
+      "audience": "individual",
+      "monthly": 100,
+      "annualMonthly": null,
+      "includedCredit": {
+        "usd": 100,
+        "scope": "api"
+      },
+      "url": "https://support.claude.com/en/articles/11049741-what-is-the-max-plan",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "claude-max-20x",
+      "product": "claude-code",
+      "name": "Ultra",
+      "audience": "individual",
+      "monthly": 200,
+      "annualMonthly": null,
+      "includedCredit": {
+        "usd": 200,
+        "scope": "api"
+      },
+      "url": "https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "codex-free",
+      "product": "codex",
+      "name": "Free",
+      "audience": "individual",
+      "monthly": 0,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "codex-go",
+      "product": "codex",
+      "name": "Go",
+      "audience": "individual",
+      "monthly": 8,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "codex-plus",
+      "product": "codex",
+      "name": "Plus",
+      "audience": "individual",
+      "monthly": 20,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "codex-pro-100",
+      "product": "codex",
+      "name": "Pro",
+      "audience": "individual",
+      "monthly": 100,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "codex-pro-200",
+      "product": "codex",
+      "name": "Pro",
+      "audience": "individual",
+      "monthly": 200,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "codex-pro-500",
+      "product": "codex",
+      "name": "Pro",
+      "audience": "individual",
+      "monthly": 500,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "copilot-free",
+      "product": "copilot",
+      "name": "Free",
+      "audience": "individual",
+      "monthly": 0,
+      "annualMonthly": null,
+      "includedCredit": null,
+      "url": "https://github.com/features/copilot/plans",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "copilot-pro",
+      "product": "copilot",
+      "name": "Pro",
+      "audience": "individual",
+      "monthly": 10,
+      "annualMonthly": null,
+      "includedCredit": {
+        "usd": 15,
+        "scope": "product"
+      },
+      "url": "https://github.com/features/copilot/plans",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "copilot-pro-plus",
+      "product": "copilot",
+      "name": "Pro+",
+      "audience": "individual",
+      "monthly": 39,
+      "annualMonthly": null,
+      "includedCredit": {
+        "usd": 70,
+        "scope": "product"
+      },
+      "url": "https://github.com/features/copilot/plans",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "copilot-max",
+      "product": "copilot",
+      "name": "Max",
+      "audience": "individual",
+      "monthly": 100,
+      "annualMonthly": null,
+      "includedCredit": {
+        "usd": 200,
+        "scope": "product"
+      },
+      "url": "https://github.com/features/copilot/plans",
+      "verifiedAt": "2026-12-13"
+    }
+  ]
+}
